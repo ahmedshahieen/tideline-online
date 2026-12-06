@@ -115,12 +115,13 @@ footer p { margin: 0 0 6px; }
 
 <main class="wrap">
   <h1>Delete your data</h1>
-  <p class="dated">Tideline Online for Android · Last updated 26 November 2026</p>
+  <p class="dated">Tideline Online for Android · Last updated 4 December 2026</p>
 
   <section class="glance" aria-labelledby="glance">
     <h2 id="glance">In short</h2>
     <ul>
-      <li>Tideline Online has <strong>no accounts</strong>. Almost everything it knows about you is stored on your own device, and you can delete it yourself in under a minute.</li>
+      <li>Tideline Online has <strong>no account of its own</strong>. Almost everything it knows about you is stored on your own device, and you can delete it yourself in under a minute.</li>
+      <li>If you are signed in to Google Play Games, a copy of your career is saved <strong>in your own Google account</strong>. You delete it there, in your Play Games settings.</li>
       <li>If you have played over the internet, Unity’s online services also hold a random <strong>guest identifier</strong> for your device. You can ask us to have it erased.</li>
     </ul>
   </section>
@@ -132,10 +133,20 @@ footer p { margin: 0 0 6px; }
     <li>Choose <strong>Tideline Online</strong>, then <strong>Storage</strong>.</li>
     <li>Tap <strong>Clear storage</strong> (on some devices <strong>Clear data</strong>) and confirm.</li>
   </ol>
-  <p>Uninstalling the game does the same. This cannot be undone: the career is not saved anywhere else.</p>
+  <p>Uninstalling the game does the same. This cannot be undone, unless a copy of the career is saved in your Google account: see the next step.</p>
   <p>Once the sign-in key is gone, the guest identifier can never be used again and nothing on your device points to it.</p>
 
-  <h2 id="online">2. Ask for the guest identifier to be erased</h2>
+  <h2 id="cloud">2. Delete the career saved in your Google account</h2>
+  <p>This applies if you have played while signed in to Google Play Games. The saved career is in your own Google account, so you remove it yourself; we cannot see it or delete it for you.</p>
+  <ol class="steps">
+    <li>Open <a href="https://play.google.com/games/profile" rel="noopener">play.google.com/games/profile</a> in a browser and sign in.</li>
+    <li>Choose <strong>Your Data</strong>, then <strong>Delete Play Games Account &amp; Data</strong>.</li>
+    <li>Under <strong>Delete individual game data</strong>, find <strong>Tideline Online</strong> and choose <strong>Delete</strong>.</li>
+  </ol>
+  <p>The same choice is in the Google Play Store app under your profile picture, <strong>Settings</strong>, <strong>General</strong>, <strong>Play Games Profile</strong>. Google describes it on its page <a href="https://support.google.com/googleplay/answer/9130646" rel="noopener">Delete your Play Games data</a>.</p>
+  <p>Do step 1 as well, or the game on your device will save the career to your account again the next time it is opened.</p>
+
+  <h2 id="online">3. Ask for the guest identifier to be erased</h2>
   <p>Write to us from any email address and ask for your Tideline Online data to be deleted.</p>
   <p><a class="button" href="mailto:ahmedwaliednoaah@gmail.com?subject=Tideline%20Online%3A%20delete%20my%20data">Email a deletion request</a></p>
   <p>or write to <a href="mailto:ahmedwaliednoaah@gmail.com">ahmedwaliednoaah@gmail.com</a> with the subject “Tideline Online: delete my data”.</p>
@@ -145,13 +156,14 @@ footer p { margin: 0 0 6px; }
     <li>if you have already removed the game, your callsign and the date and approximate time of your last online match instead.</li>
   </ul>
   <div class="note">
-    <p><strong>Why we ask for this.</strong> The guest identifier is a random code. It is not stored together with your name, your email address or your callsign, so we cannot look it up from those: the Online ID is what lets us find the right record. If you cannot send it and we cannot tell which identifier is yours, we will say so in our reply. In that case step 1 is the complete answer: it destroys the only key to the identifier, and the leftover code cannot be connected to you by anyone.</p>
+    <p><strong>Why we ask for this.</strong> The guest identifier is a random code. It is not stored together with your name, your email address or your callsign, so we cannot look it up from those: the Online ID is what lets us find the right record. If you cannot send it and we cannot tell which identifier is yours, we will say so in our reply. In that case step 1 is the complete answer for the identifier: it destroys the only key to the identifier, and the leftover code cannot be connected to you by anyone.</p>
   </div>
 
   <h2 id="what">What is deleted, and what is kept</h2>
   <ul>
     <li><strong>Deleted:</strong> the guest player record that Unity’s Authentication service holds for your device.</li>
     <li><strong>Kept for a short time:</strong> connection and room records in the logs of Unity’s services, which Unity states it removes within about 30 days. We cannot delete individual lines from those logs.</li>
+    <li><strong>Not held by us:</strong> the career saved in your Google account. It is stored by Google and deleted by you, as described in step 2.</li>
     <li><strong>Not held at all:</strong> match data. It is not stored once a match has ended.</li>
   </ul>
   <p>We act on a request within 30 days and confirm by email when it is done. There is no charge.</p>

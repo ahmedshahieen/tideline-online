@@ -115,13 +115,13 @@ footer p { margin: 0 0 6px; }
 
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="dated">Tideline Online for Android (package <code>tideline.com</code>) · Last updated 26 November 2026</p>
+  <p class="dated">Tideline Online for Android (package <code>tideline.com</code>) · Last updated 4 December 2026</p>
 
   <section class="glance" aria-labelledby="glance">
     <h2 id="glance">In short</h2>
     <ul>
-      <li>The game has <strong>no accounts, no advertising, no purchases and no analytics or tracking tools</strong>. It never asks for your name, email address or phone number.</li>
-      <li>Your career, coins, weapons and settings are <strong>stored on your device only</strong>.</li>
+      <li>The game has <strong>no account of its own, no advertising, no purchases and no analytics or tracking tools</strong>. It never asks for your name, email address or phone number.</li>
+      <li>Your career, coins, weapons and settings are <strong>stored on your device</strong>. If you are signed in to Google Play Games, a copy of the career is also saved <strong>in your own Google account</strong>, so that it comes back after a reinstall or on a new phone.</li>
       <li>The game uses two Android permissions, both for the network. It cannot reach your location, camera, microphone, contacts, photos or files.</li>
       <li>Online matches run through <strong>Unity’s online services</strong>, which receive a random guest identifier and your IP address so that players can be connected.</li>
       <li>Other players in your match see the <strong>callsign</strong> you chose and what you do in the match.</li>
@@ -160,6 +160,15 @@ footer p { margin: 0 0 6px; }
     <li><b>Settings</b><p>Controls, touch layout, sound, display and match options, and the last address you typed to join a same Wi-Fi match.</p></li>
   </ul>
 
+  <p>If Android’s own backup is switched on in your device’s settings, Android may include the game’s saved data in your device backup. That backup belongs to your Google account and is controlled by your device, not by the game.</p>
+
+  <h3>Cloud save with Google Play Games</h3>
+  <p>If you are signed in to Google Play Games on your device, the game uses Google Play Games Services to keep a copy of your career in your own Google account. Signing in is handled by Google Play Games: the game never sees your Google password or your email address. If you are not signed in, nothing in this part applies and the career stays on your device.</p>
+  <ul class="facts">
+    <li><b>Saved career</b><p>One saved game that holds your callsign, level, experience, rank, coins, the weapons, upgrades, uniforms and finishes you own, missions, match statistics and the weapons you last chose. Google stores it in your Google account. It is not sent to us and we cannot see it.</p><p class="where">Goes to: Google, in your own account</p></li>
+    <li><b>Play Games player name</b><p>Google Play Games tells the game the player name of your Play Games profile. The game shows it under Settings, Privacy, so that you can see which account is signed in. The game does not save it and does not send it anywhere.</p><p class="where">Comes from: Google</p></li>
+  </ul>
+
   <h3>When you play over the internet</h3>
   <p>Quick Play and private rooms need a way to find other players and to pass data between phones. The game uses Unity Gaming Services, run by Unity Technologies, for this. Nothing is sent until you choose to play online.</p>
   <ul class="facts">
@@ -191,6 +200,7 @@ footer p { margin: 0 0 6px; }
   <ul>
     <li><strong>To provide online play:</strong> signing your device in as a guest, listing and joining rooms, and carrying match data between players.</li>
     <li><strong>To show the match to its players:</strong> your callsign, rank and score appear to the others in your match.</li>
+    <li><strong>To keep your career:</strong> saving a copy of it in your Google account when you are signed in to Google Play Games, and bringing it back on a device that has none.</li>
     <li><strong>To keep the service working and safe:</strong> Unity uses connection records and diagnostics to operate its services, measure their use and prevent abuse.</li>
   </ul>
   <p>The information is not used for advertising or profiling, and it is never sold.</p>
@@ -199,6 +209,7 @@ footer p { margin: 0 0 6px; }
   <h2 id="share">5. Who receives it</h2>
   <ul>
     <li><strong>Unity Technologies</strong> and the vendors it uses to run Unity Gaming Services (Authentication, Multiplayer sessions and Relay). Unity handles the guest identifier, IP address and connection records described above as our service provider. See the <a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity Privacy Policy</a>.</li>
+    <li><strong>Google</strong>, when you are signed in to Google Play Games. Google handles the sign-in and stores the saved career in your account. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
     <li><strong>Other players in your match</strong>, who see your callsign, rank and actions in that match.</li>
     <li><strong>Authorities</strong>, only if the law requires it.</li>
   </ul>
@@ -207,6 +218,7 @@ footer p { margin: 0 0 6px; }
   <h2 id="keep">6. How long it is kept</h2>
   <ul>
     <li><strong>On your device:</strong> until you clear the game’s storage or uninstall the game.</li>
+    <li><strong>Saved career in your Google account:</strong> until you delete it. See <a href="delete-data.html">Delete your data</a>.</li>
     <li><strong>Guest identifier:</strong> kept by Unity until it is deleted. See <a href="delete-data.html">Delete your data</a>.</li>
     <li><strong>Connection and room records:</strong> Unity states that it keeps these for up to about 30 days.</li>
     <li><strong>Match data:</strong> not kept after the match ends.</li>
@@ -214,7 +226,7 @@ footer p { margin: 0 0 6px; }
 
   <h2 id="secure">7. Security</h2>
   <p>Everything the game sends is encrypted in transit: connections to Unity’s services, matches played over the internet, and matches played directly between devices on the same Wi-Fi network.</p>
-  <p>Your career is stored on your device and is as safe as the device itself. No method of storage or transmission is completely secure.</p>
+  <p>Your career is stored on your device and is as safe as the device itself. A copy saved with Google Play Games is protected by your Google account. No method of storage or transmission is completely secure.</p>
 
   <h2 id="rights">8. Your choices and rights</h2>
   <ul>
@@ -229,7 +241,7 @@ footer p { margin: 0 0 6px; }
   <p>The game shows armed combat between soldiers and is not intended for children under 13. We do not knowingly collect personal information from children. If you believe a child has given us personal information, write to us and we will delete it.</p>
 
   <h2 id="transfer">10. Where data is processed</h2>
-  <p>Unity runs its services on servers in several countries, including the United States, so information handled for online play may be processed outside the country you live in. Unity applies the safeguards described in its privacy policy to these transfers.</p>
+  <p>Unity runs its services on servers in several countries, including the United States, so information handled for online play may be processed outside the country you live in. Unity applies the safeguards described in its privacy policy to these transfers. The same is true of Google for a career saved with Google Play Games.</p>
 
   <h2 id="changes">11. Changes to this policy</h2>
   <p>If the game changes in a way that affects your information, for example by adding an optional online save, this page will be updated before that version is released, and the date at the top will change. The current version is always at this address.</p>
